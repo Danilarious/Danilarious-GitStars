@@ -3,8 +3,8 @@
 	"title": "Danilarious Star Atlas",
 	"description": "A generated catalog of starred GitHub repositories, grouped into stable categories.",
 	"username": "Danilarious",
-	"generatedAt": "2026-12-05T14:21:35.342Z",
-	"total": 148,
+	"generatedAt": "2026-12-06T14:24:53.010Z",
+	"total": 149,
 	"recentCount": 12,
 	"chunkSize": 100,
 	"chunkCount": 2,
@@ -140,7 +140,7 @@
 			"title": "Misc",
 			"description": "Everything that still does not fit the taxonomy cleanly after the more specific buckets have been applied.",
 			"priority": 999,
-			"count": 7
+			"count": 8
 		}
 	]
 }

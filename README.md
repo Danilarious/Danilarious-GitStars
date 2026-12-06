@@ -2,7 +2,7 @@
 
 A generated catalog of starred GitHub repositories, grouped into stable categories.
 
-Last updated: `2026-12-05T14:21:35.342Z`
+Last updated: `2026-12-06T14:24:53.010Z`
 
 ## About This Project
 
@@ -19,11 +19,11 @@ The project is useful if you want to:
 
 ## Overview
 
-- Total starred repositories: **148**
+- Total starred repositories: **149**
 - Categories in use: **19**
-- Newly detected this run: **0**
-- Removed this run: **0**
-- Metadata/category updates: **0**
+- Newly detected this run: **2**
+- Removed this run: **1**
+- Metadata/category updates: **3**
 
 ## How It Works
 
@@ -143,6 +143,7 @@ git clone <your-fork-or-copy-url>
 
     ## Recent Stars
 
+    - [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) - Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything
     - [nexu-io/open-design](https://github.com/nexu-io/open-design) - The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
     - [every-app/every-app](https://github.com/every-app/every-app) - Open source alternatives to everything.
     - [alexanderwanyoike/vibez](https://github.com/alexanderwanyoike/vibez) - An open-source DAW for electronic music, written in pure Rust
@@ -154,4 +155,3 @@ git clone <your-fork-or-copy-url>
     - [rotki/rotki](https://github.com/rotki/rotki) - A portfolio tracking, analytics, accounting and management application that protects your privacy
     - [chainflip-io/chainflip-sdk-monorepo](https://github.com/chainflip-io/chainflip-sdk-monorepo)
     - [meltvar/QuantConnect-Dashboard](https://github.com/meltvar/QuantConnect-Dashboard) - Strategy dashboard
-    - [hamzajapan/Sovereign-Citadel-Terminal](https://github.com/hamzajapan/Sovereign-Citadel-Terminal) - Sovereign-Citadel-Terminal: A Bitcoin-native financial operating system. Secure, non-custodial trading via Discreet Log Contracts (DLCs), managed by autonomous AI risk agents. Built with Rust and Tauri v2.
