@@ -2,7 +2,7 @@
 
 A generated catalog of starred GitHub repositories, grouped into stable categories.
 
-Last updated: `2026-12-07T16:59:29.632Z`
+Last updated: `2026-12-08T16:42:54.839Z`
 
 ## About This Project
 
@@ -21,9 +21,9 @@ The project is useful if you want to:
 
 - Total starred repositories: **150**
 - Categories in use: **19**
-- Newly detected this run: **1**
+- Newly detected this run: **0**
 - Removed this run: **0**
-- Metadata/category updates: **1**
+- Metadata/category updates: **0**
 
 ## How It Works
 
