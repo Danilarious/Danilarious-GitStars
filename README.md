@@ -2,7 +2,7 @@
 
 A generated catalog of starred GitHub repositories, grouped into stable categories.
 
-Last updated: `2026-12-09T18:57:35.002Z`
+Last updated: `2026-12-10T20:52:54.549Z`
 
 ## About This Project
 
@@ -19,11 +19,11 @@ The project is useful if you want to:
 
 ## Overview
 
-- Total starred repositories: **150**
+- Total starred repositories: **151**
 - Categories in use: **19**
-- Newly detected this run: **0**
+- Newly detected this run: **1**
 - Removed this run: **0**
-- Metadata/category updates: **0**
+- Metadata/category updates: **3**
 
 ## How It Works
 
@@ -143,6 +143,7 @@ git clone <your-fork-or-copy-url>
 
     ## Recent Stars
 
+    - [Diabl0269/agentsynth](https://github.com/Diabl0269/agentsynth)
     - [MongLong0214/logic-pro-mcp](https://github.com/MongLong0214/logic-pro-mcp) - Local MCP server for stateful, fail-closed Logic Pro control and live project readback.
     - [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) - Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything
     - [nexu-io/open-design](https://github.com/nexu-io/open-design) - The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
@@ -154,4 +155,3 @@ git clone <your-fork-or-copy-url>
     - [Superalgos/Superalgos](https://github.com/Superalgos/Superalgos) - Free, open-source crypto trading bot, automated bitcoin / cryptocurrency trading software, algorithmic trading bots. Visually design your crypto trading bot, leveraging an integrated charting system, data-mining, backtesting, paper trading, and multi-server crypto bot deployments.
     - [zodiaceco/zodiac-modifier-roles](https://github.com/zodiaceco/zodiac-modifier-roles) - Smart account toolkit for role-based access control
     - [rotki/rotki](https://github.com/rotki/rotki) - A portfolio tracking, analytics, accounting and management application that protects your privacy
-    - [chainflip-io/chainflip-sdk-monorepo](https://github.com/chainflip-io/chainflip-sdk-monorepo)
