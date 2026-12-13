@@ -1,7 +1,7 @@
 {
 	"version": 1,
 	"username": "Danilarious",
-	"generatedAt": "2026-12-12T20:43:50.867Z",
+	"generatedAt": "2026-12-13T19:55:44.543Z",
 	"chunkIndex": 2,
 	"chunkCount": 2,
 	"items": [
@@ -25,11 +25,11 @@
 			"starredAt": "2026-04-07T05:35:35Z",
 			"stargazersCount": 5877,
 			"license": null,
-			"category": "misc",
-			"categoryTitle": "Misc",
-			"classificationConfidence": 0.2,
-			"classificationReason": "No deterministic signals matched.",
-			"classificationSource": "default",
+			"category": "data",
+			"categoryTitle": "Data & Analytics",
+			"classificationConfidence": 0.93,
+			"classificationReason": "readme:data, readme:pipeline, readme:metrics",
+			"classificationSource": "rules",
 			"classificationReadmeUsed": true
 		},
 		{

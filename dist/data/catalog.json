@@ -3,7 +3,7 @@
 	"title": "Danilarious Star Atlas",
 	"description": "A generated catalog of starred GitHub repositories, grouped into stable categories.",
 	"username": "Danilarious",
-	"generatedAt": "2026-12-12T20:43:50.867Z",
+	"generatedAt": "2026-12-13T19:55:44.543Z",
 	"total": 151,
 	"recentCount": 12,
 	"chunkSize": 100,
@@ -77,7 +77,7 @@
 			"title": "Data & Analytics",
 			"description": "Databases, ETL, analytics stacks, warehouses, notebooks, metrics pipelines, and tools for structured data work.",
 			"priority": 70,
-			"count": 4
+			"count": 5
 		},
 		{
 			"id": "data-visualization",
@@ -140,7 +140,7 @@
 			"title": "Misc",
 			"description": "Everything that still does not fit the taxonomy cleanly after the more specific buckets have been applied.",
 			"priority": 999,
-			"count": 8
+			"count": 7
 		}
 	]
 }
