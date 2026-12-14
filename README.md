@@ -2,7 +2,7 @@
 
 A generated catalog of starred GitHub repositories, grouped into stable categories.
 
-Last updated: `2026-12-13T19:55:44.543Z`
+Last updated: `2026-12-14T22:38:26.488Z`
 
 ## About This Project
 
@@ -19,11 +19,11 @@ The project is useful if you want to:
 
 ## Overview
 
-- Total starred repositories: **151**
+- Total starred repositories: **154**
 - Categories in use: **19**
-- Newly detected this run: **0**
-- Removed this run: **0**
-- Metadata/category updates: **1**
+- Newly detected this run: **4**
+- Removed this run: **1**
+- Metadata/category updates: **5**
 
 ## How It Works
 
@@ -143,6 +143,9 @@ git clone <your-fork-or-copy-url>
 
     ## Recent Stars
 
+    - [jakehandy/fm1-browser-simulator](https://github.com/jakehandy/fm1-browser-simulator) - Play any M-VAVE FM-1 firmware in a web browser from an .rfm1 file, with the screen, sound, keys, encoders, buttons and lights.
+    - [leepokai/Codync](https://github.com/leepokai/Codync) - Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal. Agent-agnostic and free. Also a Muse and Dots alternative. Built in Rust.
+    - [elie222/rakazo](https://github.com/elie222/rakazo) - Open-source Grok Bot alternative. Choose your own model and sandbox.
     - [Diabl0269/agentsynth](https://github.com/Diabl0269/agentsynth)
     - [MongLong0214/logic-pro-mcp](https://github.com/MongLong0214/logic-pro-mcp) - Local MCP server for stateful, fail-closed Logic Pro control and live project readback.
     - [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) - Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything
@@ -152,6 +155,3 @@ git clone <your-fork-or-copy-url>
     - [spotify/basic-pitch](https://github.com/spotify/basic-pitch) - A lightweight yet powerful audio-to-MIDI converter with pitch bend detection
     - [bisq-network/bisq](https://github.com/bisq-network/bisq) - A decentralized bitcoin exchange network
     - [polakowo/vectorbt](https://github.com/polakowo/vectorbt) - The research engine that gives you an unfair advantage. Run thousands of trading ideas before others finish one.
-    - [Superalgos/Superalgos](https://github.com/Superalgos/Superalgos) - Free, open-source crypto trading bot, automated bitcoin / cryptocurrency trading software, algorithmic trading bots. Visually design your crypto trading bot, leveraging an integrated charting system, data-mining, backtesting, paper trading, and multi-server crypto bot deployments.
-    - [zodiaceco/zodiac-modifier-roles](https://github.com/zodiaceco/zodiac-modifier-roles) - Smart account toolkit for role-based access control
-    - [rotki/rotki](https://github.com/rotki/rotki) - A portfolio tracking, analytics, accounting and management application that protects your privacy

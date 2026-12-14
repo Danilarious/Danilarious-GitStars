@@ -3,8 +3,8 @@
 	"title": "Danilarious Star Atlas",
 	"description": "A generated catalog of starred GitHub repositories, grouped into stable categories.",
 	"username": "Danilarious",
-	"generatedAt": "2026-12-13T19:55:44.543Z",
-	"total": 151,
+	"generatedAt": "2026-12-14T22:38:26.488Z",
+	"total": 154,
 	"recentCount": 12,
 	"chunkSize": 100,
 	"chunkCount": 2,
@@ -63,21 +63,21 @@
 			"title": "Media & Creator Tools",
 			"description": "PDF, audio, video, image, OCR, downloader, and creator-focused utilities for producing, transforming, or consuming media.",
 			"priority": 55,
-			"count": 8
+			"count": 9
 		},
 		{
 			"id": "devops",
 			"title": "DevOps & Infra",
 			"description": "Containers, CI/CD, infrastructure-as-code, self-hosting, deployment pipelines, and observability or operations tooling.",
 			"priority": 60,
-			"count": 9
+			"count": 11
 		},
 		{
 			"id": "data",
 			"title": "Data & Analytics",
 			"description": "Databases, ETL, analytics stacks, warehouses, notebooks, metrics pipelines, and tools for structured data work.",
 			"priority": 70,
-			"count": 5
+			"count": 4
 		},
 		{
 			"id": "data-visualization",
@@ -133,7 +133,7 @@
 			"title": "Learning & Reference",
 			"description": "Tutorials, example projects, awesome-lists, notes, roadmaps, boilerplates, and repositories intended primarily for learning or reference.",
 			"priority": 150,
-			"count": 14
+			"count": 15
 		},
 		{
 			"id": "misc",
