@@ -2,7 +2,7 @@
 
 A generated catalog of starred GitHub repositories, grouped into stable categories.
 
-Last updated: `2026-12-18T11:18:05.977Z`
+Last updated: `2026-12-19T10:45:58.384Z`
 
 ## About This Project
 
