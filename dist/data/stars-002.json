@@ -1,7 +1,7 @@
 {
 	"version": 1,
 	"username": "Danilarious",
-	"generatedAt": "2026-12-19T10:45:58.384Z",
+	"generatedAt": "2026-12-20T10:49:54.268Z",
 	"chunkIndex": 2,
 	"chunkCount": 2,
 	"items": [
@@ -139,10 +139,10 @@
 			"starredAt": "2026-04-07T05:35:35Z",
 			"stargazersCount": 5943,
 			"license": "MIT",
-			"category": "learning",
-			"categoryTitle": "Learning & Reference",
-			"classificationConfidence": 0.8,
-			"classificationReason": "readme:collection, readme:reference, readme:spec",
+			"category": "data",
+			"categoryTitle": "Data & Analytics",
+			"classificationConfidence": 0.93,
+			"classificationReason": "readme:data, readme:pipeline, readme:metrics",
 			"classificationSource": "rules",
 			"classificationReadmeUsed": true
 		},
