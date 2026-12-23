@@ -3,8 +3,8 @@
 	"title": "Danilarious Star Atlas",
 	"description": "A generated catalog of starred GitHub repositories, grouped into stable categories.",
 	"username": "Danilarious",
-	"generatedAt": "2026-12-22T12:41:55.550Z",
-	"total": 154,
+	"generatedAt": "2026-12-23T12:18:33.109Z",
+	"total": 155,
 	"recentCount": 12,
 	"chunkSize": 100,
 	"chunkCount": 2,
@@ -14,7 +14,7 @@
 			"title": "AI & Agents",
 			"description": "LLM apps, agent frameworks, inference stacks, model tooling, prompting workflows, and AI-native products.",
 			"priority": 10,
-			"count": 32
+			"count": 33
 		},
 		{
 			"id": "developer-tools",
@@ -28,7 +28,7 @@
 			"title": "Frontend & UI",
 			"description": "User interfaces, component systems, static sites, dashboards, design-system implementations, and browser-first applications.",
 			"priority": 30,
-			"count": 7
+			"count": 8
 		},
 		{
 			"id": "content-cms",
@@ -70,14 +70,14 @@
 			"title": "DevOps & Infra",
 			"description": "Containers, CI/CD, infrastructure-as-code, self-hosting, deployment pipelines, and observability or operations tooling.",
 			"priority": 60,
-			"count": 11
+			"count": 10
 		},
 		{
 			"id": "data",
 			"title": "Data & Analytics",
 			"description": "Databases, ETL, analytics stacks, warehouses, notebooks, metrics pipelines, and tools for structured data work.",
 			"priority": 70,
-			"count": 5
+			"count": 4
 		},
 		{
 			"id": "data-visualization",
@@ -140,7 +140,7 @@
 			"title": "Misc",
 			"description": "Everything that still does not fit the taxonomy cleanly after the more specific buckets have been applied.",
 			"priority": 999,
-			"count": 7
+			"count": 8
 		}
 	]
 }

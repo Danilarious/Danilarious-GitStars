@@ -2,7 +2,7 @@
 
 A generated catalog of starred GitHub repositories, grouped into stable categories.
 
-Last updated: `2026-12-22T12:41:55.550Z`
+Last updated: `2026-12-23T12:18:33.109Z`
 
 ## About This Project
 
@@ -19,11 +19,11 @@ The project is useful if you want to:
 
 ## Overview
 
-- Total starred repositories: **154**
+- Total starred repositories: **155**
 - Categories in use: **19**
-- Newly detected this run: **0**
+- Newly detected this run: **1**
 - Removed this run: **0**
-- Metadata/category updates: **0**
+- Metadata/category updates: **9**
 
 ## How It Works
 
@@ -143,6 +143,7 @@ git clone <your-fork-or-copy-url>
 
     ## Recent Stars
 
+    - [anthropics/crypto-notes](https://github.com/anthropics/crypto-notes)
     - [jakehandy/fm1-browser-simulator](https://github.com/jakehandy/fm1-browser-simulator) - Play any M-VAVE FM-1 firmware in a web browser from an .rfm1 file, with the screen, sound, keys, encoders, buttons and lights.
     - [leepokai/Codync](https://github.com/leepokai/Codync) - Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal. Agent-agnostic and free. Also a Muse and Dots alternative. Built in Rust.
     - [elie222/rakazo](https://github.com/elie222/rakazo) - Open-source Grok Bot alternative. Choose your own model and sandbox.
@@ -154,4 +155,3 @@ git clone <your-fork-or-copy-url>
     - [alexanderwanyoike/vibez](https://github.com/alexanderwanyoike/vibez) - An open-source DAW for electronic music, written in pure Rust
     - [spotify/basic-pitch](https://github.com/spotify/basic-pitch) - A lightweight yet powerful audio-to-MIDI converter with pitch bend detection
     - [bisq-network/bisq](https://github.com/bisq-network/bisq) - A decentralized bitcoin exchange network
-    - [polakowo/vectorbt](https://github.com/polakowo/vectorbt) - The research engine that gives you an unfair advantage. Run thousands of trading ideas before others finish one.
